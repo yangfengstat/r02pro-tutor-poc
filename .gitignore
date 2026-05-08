@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Generated artifacts; regenerable from the source corpus and the LLM gateway.
+# Not committed to keep the repo small and avoid LLM-output churn.
+chunks.json
+index/
+demo.md
+demo.html
